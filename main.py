@@ -1,4 +1,4 @@
-LINE = "My agent is so slow it once replied to my message from last week, apologized for the delay, and then asked me what I needed last week."
+LINE = "My agent has a million-token memory, yet it still shakes my hand every morning and asks what I do for a living."
 
 
 def validated_line() -> str:
